@@ -156,3 +156,8 @@ limitation purposes.
 v1.8.2 - 2018-01-04:
 - Added AST obfuscation functions, which obfuscates by manipulating the structure of
 the AbstractSyntaxTree without using many special characters.
+
+## See also
+
+[PowerShell Pro Obfuscator](https://www.pelock.com/products/powershell-pro-obfuscator) — commercial virtualization/obfuscation for PowerShell you **own** and distribute (contrasts with module pipeline helpers). [VS Code extension](https://github.com/PELock/PowerShell-Pro-Obfuscator-VSCode-Extension).
+
